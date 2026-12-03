@@ -9,8 +9,8 @@ access to the Hetzner account.
 ## Hetzner Cloud
 
 In the Hetzner Cloud personal Hetzner account holders can be invited into a
-[project](https://docs.hetzner.com/cloud/general/faq/#what-are-projects-and-how-
-can-i-use-them) to grant them access to manage its resources.
+[project](https://docs.hetzner.com/cloud/general/faq/#what-are-projects-and-how-can-i-use-them)
+to grant them access to manage its resources.
 
 ### nixos-infra
 
