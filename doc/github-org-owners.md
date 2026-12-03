@@ -3,7 +3,7 @@
 The [NixOS GitHub enterprise](https://github.com/enterprises/nixos) and all (non-test) GitHub organisations part of it have the same set of people with the owners permission, comprised of the following team representatives:
 <!-- Also keep this in sync with the members of the @NixOS/org team! -->
 - [Foundation Board](https://nixos.org/community/teams/foundation-board) representative[^2]: [@infinisil](https://github.com/infinisil)
-- [Steering Committee](https://nixos.org/community/teams/steering-committee) representative[^3]: [@PhilipTaron](https://github.com/PhilipTaron)
+- [Steering Committee](https://nixos.org/community/teams/steering-committee) representative[^3]: [@niklaskorz](https://github.com/niklaskorz)
 - [Security Team](https://nixos.org/community/teams/security/) representative[^4]: [@mweinelt](https://github.com/mweinelt)
 
 [^2]: For legal/financial matters
