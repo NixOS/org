@@ -9,8 +9,8 @@ access to the Hetzner account.
 ## Hetzner Cloud
 
 In the Hetzner Cloud personal Hetzner account holders can be invited into a
-[project](https://docs.hetzner.com/cloud/general/faq/#what-are-projects-and-how-
-can-i-use-them) to grant them access to manage its resources.
+[project](https://docs.hetzner.com/cloud/general/faq/#what-are-projects-and-how-can-i-use-them)
+to grant them access to manage its resources.
 
 ### nixos-infra
 
@@ -28,7 +28,6 @@ The official wiki instance at [https://wiki.nixos.org].
 Project members:
 - [@lassulus](https://github.com/lassulus) admin
 - [@Mic92](https://github.com/Mic92) admin
-- [@vcunat](https://github.com/vcunat) admin
 
 ### nixpkgs-security-tracker
 
