@@ -5,6 +5,7 @@ The [NixOS GitHub enterprise](https://github.com/enterprises/nixos) and all (non
 - [Foundation Board](https://nixos.org/community/teams/foundation-board) representative[^2]: [@infinisil](https://github.com/infinisil)
 - [Steering Committee](https://nixos.org/community/teams/steering-committee) representative[^3]: [@niklaskorz](https://github.com/niklaskorz)
 - [Security Team](https://nixos.org/community/teams/security/) representative[^4]: [@mweinelt](https://github.com/mweinelt)
+- [Nixpkgs Core Team](https://nixos.org/community/teams/nixpkgs-core/) representative[^4]: [@Ma27](https://github.com/Ma27)
 
 [^2]: For legal/financial matters
 [^3]: For elected governance
