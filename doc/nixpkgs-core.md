@@ -2,6 +2,9 @@
 
 The Nixpkgs core team provides leadership for and has authority over Nixpkgs.
 
+Most of our discussions are [in a public channel in the nixpkgs Zulip](https://nixpkgs.zulipchat.com/#narrow/channel/662121-Nixpkgs-core-2027), i.e. can be read by everyone.
+We default to discussing in there, exceptions are e.g. topics involving undisclosed security issues or interpersonal conflicts.
+
 The team has the following members:
 <!-- Also keep this in sync with the members of @NixOS/nixpkgs-core! -->
 - [@Grimmauld](https://github.com/GrimmTheShrimp)
