@@ -121,7 +121,7 @@ Eligibility follows [Vote eligibility](#vote-eligibility).
 The vote is administered by the Election Committee.
 
 The question and the available options must be published at least four weeks before voting opens.
-Referendums must include a threshold required to pass; this threshold must be at least a majority of eligible voters, i.e. a threshold of at least 50% of total eligible voters, not just 50% of votes actually cast.
+Referendums must include a threshold required to pass; this threshold must be at least a majority of votes cast.
 If a referendum passes it shall take effect in the following way:
 - During the first year it requires an [extraordinary decision](#extraordinary-decisions) of the SC to overturn it.
 - After one year, it takes a mere [ordinary decision](#ordinary-decisions) of the SC to overturn it.
