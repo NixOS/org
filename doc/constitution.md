@@ -115,7 +115,7 @@ In that case, all non-involved currently serving SC members will have a simple m
 
 #### Referendums
 
-The SC may put a vote to the community by [extraordinary decision](#extraordinary-decisions).
+The SC may put a vote to the community by [ordinary decision](#ordinary-decisions).
 
 Eligibility follows [Vote eligibility](#vote-eligibility).
 The vote is administered by the Election Committee.
