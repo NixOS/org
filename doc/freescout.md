@@ -14,7 +14,7 @@ The following shared inboxes exist:
 1. NixCon Organisers <nixcon@nixos.org>: @ForsakenHarmony @andir @john-rodewald @ners @picnoir @lassulus @Ra33it0
 1. Nix Steering Committee <steering@nixos.org>: @NotAShelf @niklaskorz @cafkafk @K900 @tomberek @JulienMalka @lassulus
 1. Election Committee <elections@nixos.org>: @trespaul @ethancedwards8 @iamanaws @ners @RossComputerGuy
-1. Nixpkgs core team <nixpkgs-core@nixos.org>:
+1. Nixpkgs core team <nixpkgs-core@nixos.org>: @reckenrode @Ma27 @RaitoBezarius @GrimmTheShrimp @winterqt
 
 To request changes, change this list and open a PR.
 If you don't have a freescout account yet, @infinisil will privately ask you for a personal account email.
