@@ -44,7 +44,9 @@ See [this page](./github.md) for more information.
 
 - [Docker](https://hub.docker.com/u/nixos) - owner: infra
 - [Open collective](https://opencollective.com/nixos) - owner: foundation
-- [YouTube](https://www.youtube.com/@NixOS-Foundation) - owner: marketing
+- YouTube [NixOS channel](https://www.youtube.com/@NixOS-Foundation), [NixCon channel](https://www.youtube.com/@NixCon)
+  - owners: @infinisil, @djacu, @garbas, @ryantrinkle, @ra33it0, @thilobillerbeck, @lassulus
+  - managers: @wamirez, @fricklerhandwerk
 - [Twitter](https://twitter.com/nixos_org) - owner: marketing
 - [Mastodon](https://chaos.social/@nixos_org) - owner: marketing
 <!-- xrefcheck: ignore link -->
