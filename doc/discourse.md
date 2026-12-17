@@ -10,10 +10,10 @@ The administration is handled by 2 Moderators, 1-2 representatives from the Stee
 Administration may be handled by more Flying Circus administrators through a shared admin account to be actionable.
 
 Moderators:
-- @lassulus
+- vacant
 
 SC representatives:
-- vacant
+- @lassulus
 
 Flying Circus Administrators:
 - @ctheune
