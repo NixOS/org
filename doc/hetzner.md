@@ -35,5 +35,6 @@ The [Nixpkgs Security Tracker](https://tracker.security.nixos.org/) runs in a
 Hetzner Cloud project named `nixpkgs-security-tracker` with ID `3668536`.
 
 Project members:
-- [@erethon](https://github.com/erethon) (nixos@dgrig.com) admin
-- [@fricklerhandwerk](https://github.com/fricklerhandwerk) (valentin.gagarin@tweag.io) admin
+- [@erethon](https://github.com/erethon) admin
+- [@fricklerhandwerk](https://github.com/fricklerhandwerk) admin
+- [@yorickvP](https://github.com/yorickvP) admin
